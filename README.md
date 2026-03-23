@@ -1,4 +1,4 @@
-# 🤖 End-to-End AI Assistant with Face Authentication
+# 🤖 End-to-End AI Capstone
 
 ## 📌 About the Project
 
